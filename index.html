@@ -4,6 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>Nadya Jeny Irianda — Business Operations</title>
+<meta name="description" content="Nadya Jeny Irianda — Business Operations professional coordinating multi-department order execution, Oracle ERP, and cross-border stakeholder communication for B2B manufacturing accounts.">
+<meta property="og:title" content="Nadya Jeny Irianda — Business Operations">
+<meta property="og:description" content="Coordinating 5+ B2B accounts across Oracle ERP, sales, warehouse, and finance — with daily cross-border communication.">
+<meta property="og:type" content="profile">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -49,13 +53,27 @@
   }
 
   header.topbar{
-    position:relative; z-index:2;
+    position:sticky; top:0; z-index:10;
     display:flex; justify-content:space-between; align-items:center;
-    padding:22px 28px; max-width:980px; margin:0 auto;
+    padding:16px 28px; max-width:100%; margin:0 auto;
     font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.08em;
     color:var(--paper-dim); text-transform:uppercase;
+    background:rgba(13,20,32,0.88); backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
   }
   header.topbar .dot{color:var(--brass);}
+  header.topbar nav{display:flex; gap:22px;}
+  header.topbar nav a{
+    text-decoration:none; color:var(--paper-dim); font-size:11px; letter-spacing:0.08em;
+    transition:color .15s ease;
+  }
+  header.topbar nav a:hover{color:var(--brass);}
+  @media (max-width:700px){ header.topbar nav{display:none;} }
+  .skip-link{
+    position:absolute; left:-999px; top:0; background:var(--brass); color:var(--ink);
+    padding:10px 16px; z-index:100; font-family:'IBM Plex Mono',monospace; font-size:12px;
+  }
+  .skip-link:focus{left:12px; top:12px;}
 
   /* HERO */
   .hero{position:relative; z-index:1; padding:64px 0 80px;}
@@ -128,7 +146,9 @@
   .case-card{
     border:1px solid var(--line); border-radius:4px; background:var(--panel);
     padding:28px 28px 24px; position:relative;
+    transition:border-color .2s ease, transform .2s ease;
   }
+  .case-card:hover{border-color:var(--brass-dim); transform:translateY(-2px);}
   .case-top{display:flex; justify-content:space-between; align-items:flex-start; gap:16px; margin-bottom:14px; flex-wrap:wrap;}
   .case-title{font-family:'Barlow Condensed',sans-serif; font-size:22px; font-weight:600; text-transform:uppercase;}
   .case-tag{
@@ -229,19 +249,25 @@
 </head>
 <body>
 
+<a href="#main-content" class="skip-link">Skip to content</a>
 <div class="bg-grid"></div>
 
 <header class="topbar">
   <div>N. JENY IRIANDA</div>
+  <nav aria-label="Section navigation">
+    <a href="#case-studies">Case Studies</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
   <div><span class="dot">●</span> CIKARANG, ID</div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main-content">
 
   <section class="hero">
     <div class="eyebrow">Operations Manifest — File 001</div>
-    <h1>Keeping <span class="accent">5+ B2B accounts</span> moving, from Oracle ERP to Taiwan HQ</h1>
-    <p class="subline">Business Operations professional with 5+ years supporting sales and manufacturing operations — order execution, cross-functional coordination, and daily English communication with overseas management.</p>
+    <h1>Owning order execution across <span class="accent">5+ B2B accounts</span> — from Oracle ERP to Taiwan HQ</h1>
+    <p class="subline">Business Operations professional who runs the full order-to-cash cycle end-to-end — coordinating Sales, Warehouse, Production, Procurement, and Finance daily, with direct English-language accountability to overseas leadership. 5+ years turning cross-departmental friction into predictable, on-time fulfillment.</p>
 
     <div class="stamp">
       <span class="metric-top">5+ Accounts · Daily Dispatch</span>
@@ -253,7 +279,7 @@
       <span class="chip">Order-to-Cash</span>
       <span class="chip">Cross-Functional Coordination</span>
       <span class="chip">Advanced Excel</span>
-      <span class="chip">English — Taiwan HQ Liaison</span>
+      <span class="chip">English (Professional)</span>
     </div>
 
     <div class="cta-row">
@@ -277,119 +303,65 @@
           <span class="case-tag">Excel · Formula-Only</span>
         </div>
         <div class="case-visual">
-          <svg viewBox="0 0 560 140" xmlns="http://www.w3.org/2000/svg">
-            <rect x="0" y="0" width="560" height="140" fill="#141d2c"/>
-            <rect x="14" y="14" width="120" height="26" rx="2" fill="#1a2536" stroke="#c99a4b" stroke-width="1"/>
-            <text x="24" y="31" font-family="IBM Plex Mono, monospace" font-size="10" fill="#c99a4b">PENDING: 12</text>
-            <rect x="144" y="14" width="120" height="26" rx="2" fill="#1a2536" stroke="rgba(232,230,223,0.2)" stroke-width="1"/>
-            <text x="154" y="31" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9aa4b2">READY: 27</text>
-            <rect x="274" y="14" width="130" height="26" rx="2" fill="#1a2536" stroke="rgba(232,230,223,0.2)" stroke-width="1"/>
-            <text x="284" y="31" font-family="IBM Plex Mono, monospace" font-size="10" fill="#9aa4b2">OVERDUE: 3</text>
-            <g stroke="rgba(232,230,223,0.12)">
-              <line x1="14" y1="56" x2="546" y2="56"/>
-              <line x1="14" y1="80" x2="546" y2="80"/>
-              <line x1="14" y1="104" x2="546" y2="104"/>
-              <line x1="14" y1="128" x2="546" y2="128"/>
-            </g>
-            <rect x="14" y="60" width="380" height="14" fill="#7fa583" opacity="0.55"/>
-            <rect x="14" y="84" width="290" height="14" fill="#c99a4b" opacity="0.5"/>
-            <rect x="14" y="108" width="460" height="14" fill="#7fa583" opacity="0.4"/>
-          </svg>
+          <img src="order-fulfillment-dashboard.png" alt="Order Fulfillment Control Tower dashboard showing PO coverage, delivery coverage, status, and recommended action per SKU" loading="lazy" style="width:100%; height:auto; display:block; border-radius:2px;">
         </div>
         <div class="case-row">
           <span class="case-k">PROBLEM</span>
           <span class="case-v">Order status across Sales, Warehouse, and Finance lived in scattered files — no single view of what was pending, delayed, or ready to bill.</span>
         </div>
         <div class="case-row">
-          <span class="case-k">APPROACH</span>
-          <span class="case-v">Built a self-updating dashboard using SUMIFS/SUMIFS-based logic — no PivotTables, no Power Query — so it stays live with zero manual refresh, safe for non-technical daily use.</span>
+          <span class="case-k">CHALLENGE</span>
+          <span class="case-v">Any fix needed to work without IT support, training overhead, or disrupting how the team already worked day to day.</span>
         </div>
         <div class="case-row">
-          <span class="case-k">RESULT</span>
-          <span class="case-v">One view answers "what's pending, what's overdue, what's next" instantly — replacing manual cross-checking across departments.</span>
+          <span class="case-k">APPROACH</span>
+          <span class="case-v">Designed a self-updating dashboard on SUMIFS-based logic — deliberately avoiding PivotTables and Power Query so it stays live with zero manual refresh and stays safe for non-technical daily use.</span>
+        </div>
+        <div class="case-row">
+          <span class="case-k">EXECUTION</span>
+          <span class="case-v">Built, tested, and rolled the dashboard into daily use solo — end to end, from requirements to adoption.</span>
+        </div>
+        <div class="case-row">
+          <span class="case-k">BUSINESS IMPACT</span>
+          <span class="case-v">Replaced manual cross-checking across departments with one live view answering "what's pending, what's overdue, what's next" — supporting order execution across 5+ B2B accounts.</span>
+        </div>
+        <div class="case-row">
+          <span class="case-k">LESSONS</span>
+          <span class="case-v">Low-maintenance beats feature-rich — a tool the team actually keeps using matters more than a technically impressive one they abandon.</span>
         </div>
       </div>
 
       <div class="case-card">
         <div class="case-top">
           <span class="case-title">Procurement Process Control Dashboard</span>
-          <span class="case-tag">Excel · Formula-Only</span>
+          <span class="case-tag">Excel + Google Sheets · Apps Script</span>
         </div>
         <div class="case-visual">
-          <svg viewBox="0 0 560 140" xmlns="http://www.w3.org/2000/svg">
-            <rect x="0" y="0" width="560" height="140" fill="#141d2c"/>
-            <circle cx="60" cy="70" r="46" fill="none" stroke="rgba(232,230,223,0.15)" stroke-width="10"/>
-            <circle cx="60" cy="70" r="46" fill="none" stroke="#c99a4b" stroke-width="10" stroke-dasharray="212 289" stroke-linecap="round" transform="rotate(-90 60 70)"/>
-            <text x="60" y="76" font-family="IBM Plex Mono, monospace" font-size="15" fill="#e9e6dd" text-anchor="middle">73%</text>
-            <g stroke="rgba(232,230,223,0.12)">
-              <line x1="150" y1="30" x2="546" y2="30"/>
-              <line x1="150" y1="58" x2="546" y2="58"/>
-              <line x1="150" y1="86" x2="546" y2="86"/>
-              <line x1="150" y1="114" x2="546" y2="114"/>
-            </g>
-            <rect x="150" y="36" width="330" height="16" fill="#7fa583" opacity="0.5"/>
-            <rect x="150" y="64" width="220" height="16" fill="#c99a4b" opacity="0.5"/>
-            <rect x="150" y="92" width="140" height="16" fill="#c99a4b" opacity="0.3"/>
-            <text x="500" y="48" font-family="IBM Plex Mono, monospace" font-size="9" fill="#9aa4b2">ON TIME</text>
-            <text x="500" y="76" font-family="IBM Plex Mono, monospace" font-size="9" fill="#9aa4b2">AT RISK</text>
-          </svg>
+          <img src="procurement-dashboard.png" alt="Procurement Process Control Tower dashboard showing BPM number, customer, supplier, current status, days waiting, priority, and next action per line item" loading="lazy" style="width:100%; height:auto; display:block; border-radius:2px;">
         </div>
         <div class="case-row">
           <span class="case-k">PROBLEM</span>
-          <span class="case-v">Procurement status tracking was manual and reactive, making it hard to spot delays before they impacted production.</span>
+          <span class="case-v">Procurement status — including vendor payment due dates — was tracked manually and reactively, making it hard to spot delays or missed payments before they impacted production.</span>
+        </div>
+        <div class="case-row">
+          <span class="case-k">CHALLENGE</span>
+          <span class="case-v">Procurement and production run on different timelines, and payment risk sits inside that same process — a single system needed to surface both early enough to act on.</span>
         </div>
         <div class="case-row">
           <span class="case-k">APPROACH</span>
-          <span class="case-v">Designed a SUMIFS/IFS-driven control dashboard mirroring the same low-maintenance, formula-dynamic approach — built to fit into an existing daily routine, not replace it.</span>
+          <span class="case-v">Designed a SUMIFS/IFS-driven control dashboard for procurement status, with a linked vendor payment tracker (Google Sheets + Apps Script automation) covering due dates and payment stage — both built to fit into an existing daily routine, not replace it.</span>
         </div>
         <div class="case-row">
-          <span class="case-k">RESULT</span>
-          <span class="case-v">Procurement bottlenecks became visible early instead of surfacing as production delays.</span>
-        </div>
-      </div>
-
-      <div class="case-card">
-        <div class="case-top">
-          <span class="case-title">Vendor Payment Tracker</span>
-          <span class="case-tag">Google Sheets · Apps Script</span>
-        </div>
-        <div class="case-visual">
-          <svg viewBox="0 0 560 140" xmlns="http://www.w3.org/2000/svg">
-            <rect x="0" y="0" width="560" height="140" fill="#141d2c"/>
-            <g font-family="IBM Plex Mono, monospace" font-size="9.5" fill="#9aa4b2">
-              <rect x="14" y="14" width="532" height="22" fill="#1a2536"/>
-              <text x="24" y="29">VENDOR</text>
-              <text x="220" y="29">DUE DATE</text>
-              <text x="360" y="29">STATUS</text>
-              <line x1="14" y1="44" x2="546" y2="44" stroke="rgba(232,230,223,0.12)"/>
-              <text x="24" y="58">PT Sumber Jaya</text>
-              <text x="220" y="58">14 Jul</text>
-              <rect x="356" y="47" width="52" height="15" rx="2" fill="#7fa583" opacity="0.5"/>
-              <text x="362" y="58" fill="#141d2c">PAID</text>
-              <line x1="14" y1="70" x2="546" y2="70" stroke="rgba(232,230,223,0.12)"/>
-              <text x="24" y="84">CV Mitra Karton</text>
-              <text x="220" y="84">18 Jul</text>
-              <rect x="356" y="73" width="66" height="15" rx="2" fill="#c99a4b" opacity="0.55"/>
-              <text x="362" y="84" fill="#141d2c">DUE SOON</text>
-              <line x1="14" y1="96" x2="546" y2="96" stroke="rgba(232,230,223,0.12)"/>
-              <text x="24" y="110">PT Anugerah Logistik</text>
-              <text x="220" y="110">09 Jul</text>
-              <rect x="356" y="99" width="70" height="15" rx="2" fill="#b3574f" opacity="0.55"/>
-              <text x="362" y="110" fill="#141d2c">OVERDUE</text>
-            </g>
-          </svg>
+          <span class="case-k">EXECUTION</span>
+          <span class="case-v">Mapped the procurement process end to end before building, translated status categories into the on-time / at-risk view shown above, and automated payment status flagging (Paid / Due Soon / Overdue) so it updates without manual re-tagging.</span>
         </div>
         <div class="case-row">
-          <span class="case-k">PROBLEM</span>
-          <span class="case-v">Vendor payment status and due dates weren't centralized, creating risk of missed or duplicate payments.</span>
+          <span class="case-k">BUSINESS IMPACT</span>
+          <span class="case-v">Procurement bottlenecks became visible early instead of surfacing as production delays, and vendor payment status became a one-glance check instead of a manual file search — reducing risk of both late production inputs and missed payments.</span>
         </div>
         <div class="case-row">
-          <span class="case-k">APPROACH</span>
-          <span class="case-v">Built a dual-format tracker — Google Sheets with Apps Script automation, plus a lightweight web dashboard — to a specified layout for at-a-glance status checks.</span>
-        </div>
-        <div class="case-row">
-          <span class="case-k">RESULT</span>
-          <span class="case-v">Payment status became a one-glance check instead of a manual file search.</span>
+          <span class="case-k">LESSONS</span>
+          <span class="case-v">A dashboard only earns its keep if it changes a decision before the deadline, not after — and automation is most valuable applied to the highest-risk step first.</span>
         </div>
       </div>
 
@@ -411,10 +383,10 @@
           <div class="entry-role">Sales Assistant</div>
           <div class="entry-org">PT Hon Chuan Indonesia</div>
           <ul class="entry-list">
-            <li>Communicate directly with Taiwan-based management in English on order execution and operational priorities</li>
-            <li>Manage end-to-end sales order processing through Oracle ERP, compliant with approved quotations</li>
-            <li>Coordinate daily across Sales, Warehouse, Production, Logistics, Procurement, and Finance for on-time fulfillment</li>
-            <li>Built standardized tracking templates for purchase orders, invoices, and payment status, improving reporting efficiency</li>
+            <li>Own the English-language communication channel with Taiwan-based leadership, translating operational priorities into daily execution decisions</li>
+            <li>Run end-to-end sales order execution through Oracle ERP — full accountability from quotation approval to fulfillment</li>
+            <li>Serve as the coordination point across Sales, Warehouse, Production, Logistics, Procurement, and Finance to keep 5+ B2B accounts on schedule</li>
+            <li>Designed and rolled out standardized tracking templates for POs, invoices, and payment status — replacing ad hoc file-checking with a repeatable reporting system</li>
           </ul>
         </div>
       </div>
@@ -427,8 +399,8 @@
           <div class="entry-role">PPIC</div>
           <div class="entry-org">PT Pahala Bahari Nusantara</div>
           <ul class="entry-list">
-            <li>Monitored raw material and finished goods inventory to support uninterrupted production</li>
-            <li>Prepared production and delivery reports supporting inventory planning</li>
+            <li>Owned raw material and finished goods inventory visibility, protecting production continuity against supply gaps</li>
+            <li>Delivered production and delivery reporting that fed directly into inventory planning decisions</li>
           </ul>
         </div>
       </div>
@@ -441,8 +413,8 @@
           <div class="entry-role">Sales Support Administration</div>
           <div class="entry-org">PT Wahana Cipta Sinatria</div>
           <ul class="entry-list">
-            <li>Prepared contracts and commercial documentation with accuracy and compliance focus</li>
-            <li>Coordinated with internal teams and customers for smooth project execution</li>
+            <li>Owned contract and commercial documentation accuracy, reducing compliance risk on customer-facing agreements</li>
+            <li>Acted as the coordination link between internal teams and customers to keep project execution on track</li>
           </ul>
         </div>
       </div>
@@ -508,7 +480,7 @@
     </div>
   </section>
 
-  <section class="section reveal">
+  <section class="section reveal" id="contact">
     <div class="section-head">
       <span class="section-num">06</span>
       <span class="section-title">Consignee — Contact</span>
